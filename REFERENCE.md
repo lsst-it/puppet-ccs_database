@@ -99,4 +99,3 @@ Ensure localdb future partitions exist
 ### <a name="ccs_database--etc"></a>`ccs_database::etc`
 
 Configure /etc/ccs for CCS database
-
